@@ -1,0 +1,163 @@
+<div align="center">
+
+# 📚 E-Book System
+### A Full-Stack PHP & MySQL E-Book Platform
+
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
+![XAMPP](https://img.shields.io/badge/-XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
+
+</div>
+
+---
+
+## 📖 About The Project
+
+**E-Book System** is a dynamic, database-driven web application built with PHP and MySQL. It allows users to browse, purchase, and download e-books, participate in writing competitions, and manage their orders — all through a clean user interface and a fully functional admin panel.
+
+> 💡 Runs locally via XAMPP — PHP backend with MySQL database and PHPMailer for email support.
+
+---
+
+## ✨ Features
+
+### 👤 User Side
+- 📝 **Register & Login** — secure user authentication system
+- 📚 **Browse Books** — explore available e-books with detail pages
+- 🛒 **Cart & Checkout** — add books to cart and complete purchases
+- 📥 **Download Books** — download purchased e-books directly
+- 🏆 **Competitions** — participate in essay/writing competitions with a timer
+- 📋 **User Dashboard** — view profile and activity
+- 📦 **View Orders** — track purchase history
+- 📬 **Contact Page** — reach out via contact form
+- ℹ️ **About Page** — learn about the platform
+
+### 🛠️ Admin Side
+- Full admin panel under `/admin` for managing books, users, orders, and competition entries
+
+### 📧 Email Support
+- PHPMailer integration for sending transactional emails (registration, orders, etc.)
+
+---
+
+## 📁 Project Structure
+
+```
+ebook-system/
+│
+├── index.php                  # Homepage — featured books
+├── books.php                  # Browse all books
+├── book_detail.php            # Individual book detail page
+├── add_to_cart.php            # Add book to cart
+├── cart.php                   # View shopping cart
+├── checkout.php               # Checkout and payment
+├── download_book.php          # Download purchased e-book
+├── view_orders.php            # User order history
+├── user_dashboard.php         # User profile & dashboard
+├── competitions.php           # Writing competitions listing
+├── essay_timer_submit.php     # Timed essay submission
+├── submit_entry.php           # Competition entry handler
+├── contact.php                # Contact form page
+├── about.php                  # About page
+├── login.php                  # User login
+├── register.php               # User registration
+├── logout.php                 # Session logout
+├── db_config.php              # Database connection config
+├── ebook_system.sql           # MySQL database schema & seed data
+│
+├── PHPMailer/                 # PHPMailer library for emails
+├── admin/                     # Admin panel (manage books, users, orders)
+└── uploads/                   # Uploaded book files and cover images
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| **PHP** | Server-side logic, routing, and session management |
+| **MySQL** | Database for users, books, orders, and competitions |
+| **HTML5 & CSS3** | Frontend structure and styling |
+| **PHPMailer** | Email notifications for users |
+| **XAMPP** | Local development server (Apache + MySQL + PHP) |
+
+---
+
+## 🗄️ Database Setup
+
+1. Open **phpMyAdmin** at `http://localhost/phpmyadmin`
+2. Create a new database named `ebook_system`
+3. Click **Import** and select `ebook_system.sql`
+4. The schema and sample data will be loaded automatically ✅
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- [XAMPP](https://www.apachefriends.org/) installed (Apache + MySQL + PHP)
+
+### Installation
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/unaiza-rizwan/ebook-system.git
+
+# 2. Move the project to your XAMPP htdocs folder
+# Windows: C:/xampp/htdocs/ebook-system
+# macOS:   /Applications/XAMPP/htdocs/ebook-system
+
+# 3. Start Apache and MySQL from the XAMPP Control Panel
+
+# 4. Import the database (see Database Setup above)
+
+# 5. Open your browser and visit:
+http://localhost/ebook-system/index.php
+```
+
+### Database Configuration
+
+Open `db_config.php` and update your credentials if needed:
+
+```php
+$host     = "localhost";
+$username = "root";
+$password = "";          // default XAMPP password is empty
+$database = "ebook_system";
+```
+
+---
+
+## 🔐 Admin Panel
+
+Access the admin panel at:
+```
+http://localhost/ebook-system/admin/
+```
+Use your admin credentials set up during database import.
+
+---
+
+## 👩‍💻 Author
+
+**Unaiza Rizwan Ali**  
+Frontend & Backend Developer (Entry Level) | Software Engineering Student at Aptech (2027)
+
+📧 unaizaali888@gmail.com  
+🌍 Karachi, Pakistan  
+🐙 [GitHub Profile](https://github.com/unaiza-rizwan)
+
+---
+
+## 📄 License
+
+This project is open source and available for educational and portfolio purposes.
+
+---
+
+<div align="center">
+  <i>Built with ❤️ as a full-stack portfolio project — demonstrating PHP, MySQL, authentication, and e-commerce logic.</i>
+</div>
