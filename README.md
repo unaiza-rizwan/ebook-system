@@ -1,6 +1,5 @@
-<div align="center">
-
 # 📚 E-Book System
+
 ### A Full-Stack PHP & MySQL E-Book Platform
 
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -8,8 +7,6 @@
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
 ![XAMPP](https://img.shields.io/badge/-XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
-
-</div>
 
 ---
 
@@ -21,9 +18,33 @@
 
 ---
 
+## 📸 Screenshots
+
+<!--
+Yahan apni screenshots lagayein:
+1. Repo mein "screenshots" naam ka naya folder banayein
+2. Har page ka screenshot upload karein (home, books, cart, admin panel waghera)
+3. Neeche diye gaye har (screenshots/xxx.png) ko apni image ke naam se replace karein
+-->
+
+| Homepage | Browse Books |
+|---|---|
+| ![Homepage](screenshots/homepage.png) | ![Books](screenshots/books.png) |
+
+| Cart & Checkout | User Dashboard |
+|---|---|
+| ![Cart](screenshots/cart.png) | ![Dashboard](screenshots/dashboard.png) |
+
+| Admin Panel |
+|---|
+| ![Admin Panel](screenshots/admin.png) |
+
+---
+
 ## ✨ Features
 
 ### 👤 User Side
+
 - 📝 **Register & Login** — secure user authentication system
 - 📚 **Browse Books** — explore available e-books with detail pages
 - 🛒 **Cart & Checkout** — add books to cart and complete purchases
@@ -35,9 +56,11 @@
 - ℹ️ **About Page** — learn about the platform
 
 ### 🛠️ Admin Side
+
 - Full admin panel under `/admin` for managing books, users, orders, and competition entries
 
 ### 📧 Email Support
+
 - PHPMailer integration for sending transactional emails (registration, orders, etc.)
 
 ---
@@ -67,6 +90,7 @@ ebook-system/
 ├── db_config.php              # Database connection config
 ├── ebook_system.sql           # MySQL database schema & seed data
 │
+├── screenshots/                # Project screenshots (add your own here)
 ├── PHPMailer/                 # PHPMailer library for emails
 ├── admin/                     # Admin panel (manage books, users, orders)
 └── uploads/                   # Uploaded book files and cover images
@@ -76,13 +100,13 @@ ebook-system/
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| **PHP** | Server-side logic, routing, and session management |
-| **MySQL** | Database for users, books, orders, and competitions |
-| **HTML5 & CSS3** | Frontend structure and styling |
-| **PHPMailer** | Email notifications for users |
-| **XAMPP** | Local development server (Apache + MySQL + PHP) |
+| Technology       | Purpose                                             |
+| ---------------- | ----------------------------------------------------|
+| **PHP**          | Server-side logic, routing, and session management  |
+| **MySQL**        | Database for users, books, orders, and competitions |
+| **HTML5 & CSS3** | Frontend structure and styling                       |
+| **PHPMailer**    | Email notifications for users                        |
+| **XAMPP**        | Local development server (Apache + MySQL + PHP)      |
 
 ---
 
@@ -98,11 +122,12 @@ ebook-system/
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - [XAMPP](https://www.apachefriends.org/) installed (Apache + MySQL + PHP)
 
 ### Installation
 
-```bash
+```
 # 1. Clone the repository
 git clone https://github.com/unaiza-rizwan/ebook-system.git
 
@@ -122,7 +147,7 @@ http://localhost/ebook-system/index.php
 
 Open `db_config.php` and update your credentials if needed:
 
-```php
+```
 $host     = "localhost";
 $username = "root";
 $password = "";          // default XAMPP password is empty
@@ -134,20 +159,22 @@ $database = "ebook_system";
 ## 🔐 Admin Panel
 
 Access the admin panel at:
+
 ```
 http://localhost/ebook-system/admin/
 ```
+
 Use your admin credentials set up during database import.
 
 ---
 
 ## 👩‍💻 Author
 
-**Unaiza Rizwan Ali**  
+**Unaiza Rizwan Ali**
 Frontend & Backend Developer (Entry Level) | Software Engineering Student at Aptech (2027)
 
-📧 unaizaali888@gmail.com  
-🌍 Karachi, Pakistan  
+📧 unaizaali888@gmail.com
+🌍 Karachi, Pakistan
 🐙 [GitHub Profile](https://github.com/unaiza-rizwan)
 
 ---
@@ -158,6 +185,4 @@ This project is open source and available for educational and portfolio purposes
 
 ---
 
-<div align="center">
-  <i>Built with ❤️ as a full-stack portfolio project — demonstrating PHP, MySQL, authentication, and e-commerce logic.</i>
-</div>
+*Built with ❤️ as a full-stack portfolio project — demonstrating PHP, MySQL, authentication, and e-commerce logic.*
