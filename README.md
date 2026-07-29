@@ -29,15 +29,15 @@ Yahan apni screenshots lagayein:
 
 | Homepage | Browse Books |
 |---|---|
-| <img width="1826" height="778" alt="image" src="https://github.com/user-attachments/assets/7d7cf038-a9f0-434d-9064-8b8eb7860df0" />
- | <img width="888" height="768" alt="image" src="https://github.com/user-attachments/assets/84cae610-4511-4e1c-91b6-e0f9ee1cafd1" />
+| <img width="1826" height="778" alt="image" src="https://github.com/user-attachments/assets/7d7cf038-a9f0-434d-9064-8b8eb7860df0" />| 
+|<img width="888" height="768" alt="image" src="https://github.com/user-attachments/assets/84cae610-4511-4e1c-91b6-e0f9ee1cafd1" />
  |
 
 | Cart & Checkout | User Dashboard |
 |---|---|
 | <img width="1499" height="567" alt="image" src="https://github.com/user-attachments/assets/0f3a6887-a707-4ec5-b661-7ebe42f2e793" />
- <img width="920" height="810" alt="image" src="https://github.com/user-attachments/assets/7dc98e4a-3e16-4073-bfd7-73bc30a70676" />
-|<img width="1900" height="666" alt="image" src="https://github.com/user-attachments/assets/e574c5b7-602d-462a-bb04-ee70d2407251" />
+ <img width="920" height="810" alt="image" src="https://github.com/user-attachments/assets/7dc98e4a-3e16-4073-bfd7-73bc30a70676" />|
+ |<img width="1900" height="666" alt="image" src="https://github.com/user-attachments/assets/e574c5b7-602d-462a-bb04-ee70d2407251" />
 |
 
 | Admin Panel |
