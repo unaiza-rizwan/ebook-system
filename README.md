@@ -27,9 +27,10 @@ Yahan apni screenshots lagayein:
 3. Neeche diye gaye har (screenshots/xxx.png) ko apni image ke naam se replace karein
 -->
 
-| Homepage | Browse Books |
+| Homepage | 
 |---|---|
 | <img width="1826" height="778" alt="image" src="https://github.com/user-attachments/assets/7d7cf038-a9f0-434d-9064-8b8eb7860df0" />| 
+| Browse Books |
 |<img width="888" height="768" alt="image" src="https://github.com/user-attachments/assets/84cae610-4511-4e1c-91b6-e0f9ee1cafd1" />
  |
 
